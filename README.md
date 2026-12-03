@@ -25,3 +25,11 @@ Titanic dataset (891 passengers, 12 columns), from Kaggle
 ## Files
 - task1_titanic_cleaning.ipynb
 - titanic_cleaned.csv
+
+## Dataset
+Titanic dataset (891 passengers, 12 columns), from the Kaggle competition
+"Titanic - Machine Learning from Disaster".
+
+- Kaggle: https://www.kaggle.com/competitions/titanic
+- Copy used in the notebook: https://github.com/datasciencedojo/datasets
+  (titanic.csv, same structure as Kaggle's train.csv)
